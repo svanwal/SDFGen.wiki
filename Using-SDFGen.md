@@ -1,4 +1,4 @@
-Usage: ./bin/SDFGen filename dx padding
+Usage: `./bin/SDFGen filename dx padding`
 
 _filename_ specifies a Wavefront OBJ (text) file representing a *triangle* mesh (no quad or poly meshes allowed). File must use the suffix .obj
 
